@@ -51,7 +51,7 @@ extra-doc-files:    CHANGELOG.md
 -- extra-source-files:
 
 common warnings
-    ghc-options: -Wall
+    ghc-options: 
 
 executable aoc2025
     -- Import common warning flags.
@@ -61,7 +61,7 @@ executable aoc2025
     main-is:          Main.hs
 
     -- Modules included in this executable, other than Main.
-    other-modules: Day1, Utils
+    other-modules: Day1, Day2, Utils
 
     -- LANGUAGE extensions used by modules in this package.
     -- other-extensions:
@@ -70,7 +70,7 @@ executable aoc2025
     build-depends:    base ^>=4.18.2.1, containers, array, split
 
     -- Directories containing source files.
-    hs-source-dirs:   app, app/day1
+    hs-source-dirs:   app, app/day1, app/day2
 
     -- Base language which the package is written in.
     default-language: Haskell2010

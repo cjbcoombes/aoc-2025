@@ -14,7 +14,7 @@ solve1 = count ((== 0) . (`mod` 100)) . scanl (+) 50
 
 solve2 :: [Integer] -> Integer
 solve2 l = sum . map rot $ zipped
-    where q100 x = if x < 0 then (x - 99) `quot` 100 else x `quot` 100
+    where q100 x = if x < 0 then (x - 99) `quot` 100 else x `quot` 100 -- could use `div` instead of `quot` ??
           loops = scanl (+) 50 l
           zipped = zip loops (drop 1 loops)
           rot (a,b) = if b < a then q100 (-b) - q100 (-a) else q100 b - q100 a
