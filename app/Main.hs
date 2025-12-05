@@ -14,4 +14,4 @@ import Day11 (part1, part2)
 import Day12 (part1, part2)
 
 main :: IO ()
-main = Day3.part1 >> Day3.part2
+main = Day4.part1 >> Day4.part2
