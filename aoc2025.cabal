@@ -67,7 +67,7 @@ executable aoc2025
     -- other-extensions:
 
     -- Other library packages from which modules are imported.
-    build-depends:    base ^>=4.18.2.1, containers, array, split
+    build-depends:    base ^>=4.18.2.1, containers, array, split, multiset
 
     -- Directories containing source files.
     hs-source-dirs:   app, app/day1, app/day2, app/day3, app/day4, app/day5, app/day6, app/day7, app/day8, app/day9, app/day10, app/day11, app/day12
